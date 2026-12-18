@@ -1,3 +1,9 @@
+Changes in v2.15.5 - 2026-12-17
+- Issue 40587: Broker: Close the metrics log file after opening it for metricsHandler
+- Broker: Regularize error logging in broker HTTP
+- Client: Update example torrc to match builtins
+- Updates to dependencies: security fixes for pion/dtls and golang.org/x/net
+
 Changes in version v2.15.4 - 2026-11-18
 - Issue 40556: Server: Fix remote bridge crash due to ClientID map eviction
 - Issue 40552: Server: Bound creation of smux streams
